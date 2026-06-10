@@ -26,13 +26,13 @@ export default function ProfileHero() {
 
       {/* Bio */}
       <p style={{ color: "var(--muted)", maxWidth: 400, margin: "0 auto 20px", fontSize: 14, lineHeight: 1.7 }}>
-        Learning web development one step at a time. Building cool things with Next.js!
+        Learning web development.I am a student and I am passionate about technology and programming. 
       </p>
 
       {/* Stats */}
       <div style={{ display: "flex", justifyContent: "center", gap: 12 }}>
         {[
-          { label: "Projects", val: "5" },
+          { label: "Projects", val: "1" },
           { label: "Commits", val: "50" },
           { label: "Coffee", val: "∞" }
         ].map(s => (
